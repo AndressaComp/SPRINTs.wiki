@@ -4,7 +4,7 @@
 - [Matriz de Eisenhower](https://github.com/AndressaComp/SPRINTs/issues/13#issue-1771859028).
 - [Git](https://github.com/AndressaComp/SPRINTs/issues/1#issue-1762490733).
 - [GitLab](https://github.com/AndressaComp/SPRINTs/issues/2#issue-1762514450).
-
+---
 ## DIA 2🔖
 **Materiais de Estudo:**
 - [Fundamentos do SCRUM Agile | Rápido e Prático](https://github.com/AndressaComp/SPRINTs/issues/4#issue-1763967634).
