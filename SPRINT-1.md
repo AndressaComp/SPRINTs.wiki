@@ -1,6 +1,6 @@
 # Materiais de Estudo Referentes à SPRINT 1📖
 ## DIA 1🔖
-**Materiais de Estudo:**
+**Materiais de Estudo:** <kbd>Materiais de Estudo</kbd>
 - [Matriz de Eisenhower](https://github.com/AndressaComp/SPRINTs/issues/13#issue-1771859028).
 - [Git](https://github.com/AndressaComp/SPRINTs/issues/1#issue-1762490733).
 - [GitLab](https://github.com/AndressaComp/SPRINTs/issues/2#issue-1762514450).
