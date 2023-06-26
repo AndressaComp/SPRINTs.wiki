@@ -1,4 +1,5 @@
 # Materiais de Estudo Referentes à SPRINT 1📖
+> Tive ajuda do Fabio Eloy Passos na criação e edição da Wiki.
 ## DIA 1🔖
 **Materiais de Estudo:**
 - [Matriz de Eisenhower](https://github.com/AndressaComp/SPRINTs/issues/13#issue-1771859028).
