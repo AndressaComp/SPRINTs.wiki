@@ -26,12 +26,6 @@
 ## DIA 7 e 8🔖
 **Materiais de Estudo:**
 - [Plano de aprendizado básico AWS](https://github.com/AndressaComp/SPRINTs/issues/9#issue-1765838087).
-
-| DIA 1 | DIA 2 | 
-| - | - |
-| [Matriz de Eisenhower](https://github.com/AndressaComp/SPRINTs/issues/13#issue-1771859028) | [Fundamentos do SCRUM Agile | Rápido e Prático](https://github.com/AndressaComp/SPRINTs/issues/4#issue-1763967634) |
-| [Git](https://github.com/AndressaComp/SPRINTs/issues/1#issue-1762490733) | |
-| [GitLab](https://github.com/AndressaComp/SPRINTs/issues/2#issue-1762514450) | |
 ---
 ## DIA 9🔖
 **Materiais de Estudo:**
